@@ -120,6 +120,7 @@ Le déficit pluvial de 2025 est principalement dû à la grande saison des pluie
 
 Les commandes ci-dessous sont pour Windows (PowerShell).
 
+```
 git clone <https://github.com/david-s-23/projet-meteo.git>
 cd projet-meteo
 python -m venv .venv
@@ -128,9 +129,11 @@ pip install -r requirements.txt
 python get_data.py
 
 Il faut ensuite exécuter les notebooks dans l'ordre : `01_audit.ipynb`, `02_cleaning.ipynb` puis `03_eda.ipynb`. Le notebook 02 produit les données nettoyées et le notebook 03 enregistre les graphiques dans `reports/figures/`.
+```
 
 ## Structure du dépôt
 
+```
 projet-meteo/
 ├── data/
 │   ├── raw/          (données brutes d'Open-Meteo)
@@ -145,3 +148,4 @@ projet-meteo/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+```
