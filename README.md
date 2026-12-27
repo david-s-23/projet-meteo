@@ -127,9 +127,10 @@ python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 python get_data.py
+```
 
 Il faut ensuite exécuter les notebooks dans l'ordre : `01_audit.ipynb`, `02_cleaning.ipynb` puis `03_eda.ipynb`. Le notebook 02 produit les données nettoyées et le notebook 03 enregistre les graphiques dans `reports/figures/`.
-```
+
 
 ## Structure du dépôt
 
