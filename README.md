@@ -121,7 +121,7 @@ Le déficit pluvial de 2025 est principalement dû à la grande saison des pluie
 Les commandes ci-dessous sont pour Windows (PowerShell).
 
 ```
-git clone <https://github.com/david-s-23/projet-meteo.git>
+git clone https://github.com/david-s-23/projet-meteo.git
 cd projet-meteo
 python -m venv .venv
 .venv\Scripts\Activate.ps1
